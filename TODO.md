@@ -2,7 +2,7 @@
 
     * wandering or stationary?
 
-* setting equipment types (use `evennia.contrib.clothing.Clothing` - detect clothing_type)
+* setting equipment types (use `evennia.contrib.clothing.Clothing` - select a `clothing_type` for the spawned object)
 
 * equipping mobs -- in the area files, mobs get equipped, after creation, by the reset 'M' command, which spawns the equipment and places it on the mob. Right now, we only handle the reset 'O' command which drops room loot and permanent objects.
 
