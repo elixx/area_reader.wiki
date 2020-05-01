@@ -1,6 +1,10 @@
 * mob import and creation
 
+    * wandering or stationary?
+
 * setting equipment types (use `evennia.contrib.clothing.Clothing` - detect clothing_type)
+
+* equipping mobs -- in the area files, mobs get equipped, after creation, by the reset 'M' command, which spawns the equipment and places it on the mob. Right now, we only handle the reset 'O' command which drops room loot and permanent objects.
 
 * store original vnum as an attribute in spawned objects
     * allow future imported areas to connect exits existing rooms based on original vnum
