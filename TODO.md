@@ -12,3 +12,5 @@
 * change the rooms_enumerated, rooms_created, etc. status booleans to be persistent. We could record these statuses, per areaname, in the Evennia DB. This would make it possible to prevent importing of an area that has already been spawned.
 
     * It would then be possible to keep a directory of .ARE files that get checked for new content and automatically spawned on reload.
+
+* add networkx (or other visualization) to generate maps as areas are created
